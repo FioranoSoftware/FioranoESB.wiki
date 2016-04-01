@@ -1,0 +1,1 @@
+Copyright © 2008-2016, Fiorano Software and affiliates. All rights reserved.
